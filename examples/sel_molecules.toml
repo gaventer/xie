@@ -1,0 +1,6 @@
+[selection]
+mol_a = "1-3"
+mol_b = "4,6"
+units = "real"
+epsilon = 1.0
+minimum_image = false

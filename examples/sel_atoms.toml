@@ -1,0 +1,6 @@
+[selection]
+group_a = "1-24,30"
+group_b = "25-48"
+units = "si"
+epsilon = 1.0
+minimum_image = true
